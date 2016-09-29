@@ -36,3 +36,4 @@ Most of wiki pages in this project is expected to be in Russian.
   * [Am2901 Four-Bit Bipolar Microprocessor Slice](https://github.com/besm6/micro-besm/raw/master/doc/am2901bc.pdf) (datasheet) - аналог К1804ВС1
   * [Am2904 Status and Shift Control Unit](https://github.com/besm6/micro-besm/raw/master/doc/am2904.pdf) (datasheet) - аналог К1804ВР2
   * [Am2910 Microprogram Controller](https://github.com/besm6/micro-besm/raw/master/doc/am2910.pdf) (datasheet) - аналог К1804ВУ4
+  * Советские микросхемы [КР1802ВВ1, К1804ВС1, К1804ВУ4, К1804ВР2](https://github.com/besm6/micro-besm/raw/master/doc/k1804.pdf)
