@@ -31,6 +31,12 @@ Most of wiki pages in this project is expected to be in Russian.
   * [Технический проект процессора-эмулятора "МКБ-8601"](http://vak.ru/doku.php/proj/besm/doc-mkb/micro-besm)
   * [Кросс-система "МикроБ"](http://vak.ru/doku.php/proj/besm/microb)
   * [Кросс-система МКБ-8601: Программный эмулятор](Emulator)
+  * [Архитектурные особенности МКБ-8601, интегральной ЭВМ ряда БЭСМ-6](https://github.com/besm6/micro-besm/raw/master/doc/p11-91-43.pdf)
+  * [Логическое моделирование процессора МКБ-8601](https://github.com/besm6/micro-besm/raw/master/doc/p11-91-44.pdf)
+  * [Микропрограммное тестирование центрального процессора и памяти в МКБ-8601](https://github.com/besm6/micro-besm/raw/master/doc/p11-91-45.pdf)
+  * [Микропрограммная реализация системы команд МКБ-8601](https://github.com/besm6/micro-besm/raw/master/doc/p11-91-46.pdf)
+  * [Принципы организации и структура ОС МКБ-8601](https://github.com/besm6/micro-besm/raw/master/doc/p11-91-47.pdf)
+  * [Эмуляция операционной системы БЭСМ-6](https://github.com/besm6/micro-besm/raw/master/doc/p11-91-48.pdf)
 
 Микросхемы:
   * [Am2901 Four-Bit Bipolar Microprocessor Slice](https://github.com/besm6/micro-besm/raw/master/doc/am2901bc.pdf) (datasheet) - аналог К1804ВС1
