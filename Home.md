@@ -44,3 +44,9 @@ Most of wiki pages in this project is expected to be in Russian.
   * [Am2904 Status and Shift Control Unit](https://github.com/besm6/micro-besm/raw/master/doc/am2904.pdf) (datasheet) - аналог К1804ВР2
   * [Am2910 Microprogram Controller](https://github.com/besm6/micro-besm/raw/master/doc/am2910.pdf) (datasheet) - аналог К1804ВУ4
   * Советские микросхемы [КР1802ВВ1, К1804ВС1, К1804ВУ4, К1804ВР2](https://github.com/besm6/micro-besm/raw/master/doc/k1804.pdf)
+
+Статьи:
+  * [БЭСМ-6: вчера, сегодня… завтра?](http://www.besm6.org/wiki/1990-dubna-retro86) - публикация 1990 года в газете "Дубна" о проекте Ретро-86.
+  * [Дела давно минувших дней](http://www.besm6.org/wiki/2016-sapozhnikov) - статья А.П. Сапожникова к 50-летию Лаборатории Вычислительной Техники и Автоматизации ОИЯИ.
+
+
