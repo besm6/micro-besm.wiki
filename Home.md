@@ -29,7 +29,7 @@ Most of wiki pages in this project is expected to be in Russian.
 
 Документация:
   * [Технический проект процессора-эмулятора "МКБ-8601"](http://vak.ru/doku.php/proj/besm/doc-mkb/micro-besm)
-  * [Кросс-система "МикроБ"](http://vak.ru/doku.php/proj/besm/microb)
+  * [Ассемблер микрокода "МикроБ"](Microcode-Assembler)
   * [Кросс-система МКБ-8601: Программный эмулятор](Emulator)
   * [Архитектурные особенности МКБ-8601, интегральной ЭВМ ряда БЭСМ-6](https://github.com/besm6/micro-besm/raw/master/doc/jinr91-43.pdf)
   * [Логическое моделирование процессора МКБ-8601](https://github.com/besm6/micro-besm/raw/master/doc/jinr91-44.pdf)
@@ -48,5 +48,3 @@ Most of wiki pages in this project is expected to be in Russian.
 Статьи:
   * [БЭСМ-6: вчера, сегодня… завтра?](http://www.besm6.org/wiki/1990-dubna-retro86) - публикация 1990 года в газете "Дубна" о проекте Ретро-86.
   * [Дела давно минувших дней](http://www.besm6.org/wiki/2016-sapozhnikov) - статья А.П. Сапожникова к 50-летию Лаборатории Вычислительной Техники и Автоматизации ОИЯИ.
-
-
