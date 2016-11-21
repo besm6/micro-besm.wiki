@@ -119,7 +119,7 @@ make run
 Если Вы работаете под Windows, вместо Makefile можно использовать следующие команды:
 
 ```
-cd micro-besm/tests/cpu/modelsim
+cd micro-besm/tests/cpu/ncsim
 xvlog --nolog --sv ../../../rtl/cpu.sv ../../../rtl/datapath.sv ../../../rtl/extbus.sv ../../../rtl/am2901.sv ../../../rtl/am2902.sv ../../../rtl/am2904.sv ../../../rtl/am2910.sv ../../../rtl/k1802bb1.sv ../../../rtl/decoder.sv ../../../rtl/arbiter.sv ../../../rtl/shifter.sv ../../../rtl/clz.sv ../../../rtl/i8253.sv ../../../rtl/tmemory.sv ../../../rtl/tracer.sv ../test_cpu.sv
 xelab --nolog testbench
 xsim --R --log run.log testbench --testplusarg hex=../test.hex --testplusarg limit=40000 --testplusarg trace=1
