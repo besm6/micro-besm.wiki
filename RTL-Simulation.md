@@ -19,8 +19,8 @@ description. Его можно превратить в файл прошивки
 коммерческого качества:
   * В состав пакета Altera Quartus Prime Lite входит симулятор Mentor ModelSim Starter Edition.
     При размере проекта больше 10000 строк он выдаёт предупреждение:
-    "Warning: Design size of NNNNN statements exceeds ModelSim Altera Starter recommended capacity.
-    Expect performance to be adversely affected".
+    "```Warning: Design size of NNNNN statements exceeds ModelSim Altera Starter recommended capacity.
+    Expect performance to be adversely affected```".
     Впрочем, размер кода микро-БЭСМ не превышает этот лимит.
     Скачать можно по ссылке: [ModelSim-Intel FPGA Edition](http://dl.altera.com/?product=modelsim_ae#tabs-2).
 
