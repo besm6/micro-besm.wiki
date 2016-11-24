@@ -32,6 +32,7 @@ Most of wiki pages in this project is expected to be in Russian.
   * [Архитектура микро-БЭСМ в режиме пользователя](User-Mode-Architecture), [в режиме БЭСМ-6](BESM6-Mode-Architecture), [в привилегированном режиме](Privileged-Architecture)
   * [Ассемблер микрокода "МикроБ"](Microcode-Assembler)
   * [Кросс-система МКБ-8601: Программный эмулятор](Emulator)
+  * [Загрузчик кросс-системы МКБ-8601](Loader)
   * [Архитектурные особенности МКБ-8601, интегральной ЭВМ ряда БЭСМ-6](https://github.com/besm6/micro-besm/raw/master/doc/jinr91-43.pdf)
   * [Логическое моделирование процессора МКБ-8601](https://github.com/besm6/micro-besm/raw/master/doc/jinr91-44.pdf)
   * [Микропрограммное тестирование центрального процессора и памяти в МКБ-8601](https://github.com/besm6/micro-besm/raw/master/doc/jinr91-45.pdf)
