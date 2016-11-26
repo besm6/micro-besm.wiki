@@ -126,7 +126,7 @@
  5           ACU  ANU
  6
  7
- 8 EXT/ A+U  A-U  U-A            A/U  A*U  UTY
+ 8 FUN  A+U  A-U  U-A            A/U  A*U  UTY
  9 UTC                 XTY  YAX  YEX  YOX  YTX  A+L  A-L  L-A            A/L  A*L
  a VTMH VTMQ VTMB VTMF UTCS                     VRM  UZAS U1AS JOVR JCRY JAGT JAGE
  b JALT JALE JAEQ JANE      JMPS ATH  STH  HTA  HTS  A+H  A-H  H-A            A/H
@@ -141,7 +141,7 @@
 
 ```
 ----0----1----2----3----4----5----6----7----8----9----a----b----c----d----e----f--
- 0 EXTC
+ 0 CFUN
  1                               ASN                           E+N  E-N
  2 ATI  STI  ITS       MTJ  J+M       J-M
  3
@@ -227,7 +227,7 @@
   * XTR (db) - установка РР по коду
   * NTR (3f 82) - установка РР по адресу
   * RTE (3f 83) - выдача РР
-  * EXT/ (80), EXTC (3f 00) - экстракоды
+  * FUN (80), CFUN (3f 00) - экстракоды
 
 ### Команды с непосредственным операндом
 
