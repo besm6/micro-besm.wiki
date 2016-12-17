@@ -133,7 +133,7 @@
  c A*H  AAH  AEH  AOH  ATQ  STQ  QTA  QTS  AEQ  AAQ  AOQ  ATB  STB  BTA  BTS  AEB
  d AAB  AOB  ATF  STF  FTA  FTS  AEF  AAF  AOF  SETF CLRF XTR  ATD  DTA
  e                          A+X  A-X  X-A  AMX  AVX  A*X  UZA  UIA
- f RMOD WMOD SETR CLRR SEMR TTX  TTA  SEMW SMON CMON                IJP
+ f RMOD WMOD SETR CLRR SEMR TTX  TTA  SEMW SMON CMON
 ----0----1----2----3----4----5----6----7----8----9----a----b----c----d----e----f--
 ```
 
@@ -156,7 +156,7 @@
  c
  d
  e
- f                                                                       RET  HLT
+ f                                                                  IJP  RET  HLT
 ----0----1----2----3----4----5----6----7----8----9----a----b----c----d----e----f--
 ```
 
