@@ -149,7 +149,7 @@
  5
  6
  7
- 8 ITA  YTA  NTR  RTE  AAY  AEY  AOY RETSZ RETS
+ 8 ITA  YTA  NTR  RTE  AAY  AEY  AOY
  9 MCJ  MSN            MPAC MUNP ASNA
  a      EXTF A+I  A-I  I-A            A/I  A*I  AAI  AEI  AOI
  b NTA  NTS  AEN  AAN  AON
@@ -295,8 +295,7 @@
   * JAEQ (b2) - переход, если сумматор равен 0
   * JANE (b3) - переход, если сумматор не равен 0
   * JMPS (b5) - переход к подпрограмме
-  * RETS (3f 88) - возврат из подпрограммы
-  * RETSZ (3f 87) - возврат из подпрограммы на левую команду
+  * RET (3f fe) - возврат из подпрограммы или экстракода
 
 ### Целая 64-разрядная арифметика
 
