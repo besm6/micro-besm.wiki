@@ -28,7 +28,7 @@ Most of wiki pages in this project is expected to be in Russian.
 используя сохранившиеся исходные тексты микрокоманд, тестов и операционной системы.
 
 Документация:
-  * [Технический проект процессора-эмулятора "МКБ-8601"](http://vak.ru/doku.php/proj/besm/doc-mkb/micro-besm)
+  * [Технический проект процессора-эмулятора "МКБ-8601" (битая ссылка)](http://vak.ru/doku.php/proj/besm/doc-mkb/micro-besm)
   * [Архитектура микро-БЭСМ в режиме пользователя](User-Mode-Architecture), [в режиме БЭСМ-6](BESM6-Mode-Architecture), [в привилегированном режиме](Privileged-Architecture)
   * [Ассемблер микрокода "МикроБ"](Microcode-Assembler)
   * [Кросс-система МКБ-8601: Программный эмулятор](Emulator)
